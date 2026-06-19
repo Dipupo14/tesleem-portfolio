@@ -222,7 +222,7 @@ export default function Home() {
       </section>
 
       <section id="about" className="mx-auto max-w-6xl px-5 py-24">
-        <SectionHeading eyebrow="About" title="A multidisciplinary builder with scientific depth." />
+        <SectionHeading eyebrow="About" title="A multidisciplinary builder with scientific depth based in Nigeria 🇳🇬." />
         <motion.div
           variants={container}
           initial="hidden"
